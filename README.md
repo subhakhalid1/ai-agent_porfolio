@@ -1,12 +1,12 @@
 # 🧠 AI Agent Portfolio
 
-Welcome to my collection of intelligent AI agents designed to streamline workflows and enhance productivity. As an analytics professional with a passion for automation, I've created these specialized tools to solve real-world problems through the power of artificial intelligence.
+Welcome to my collection of intelligent AI agents designed to streamline workflows and enhance productivity. As an analytics professional exploring automation, I’ve started building AI agents with MindStudio. These early tools are simple, but they lay the foundation for more advanced solutions that will support analytics work—for myself and for businesses.
 
 ---
 
 ## 👋 About Me
 
-I'm Subha Khalid, a data-driven professional with expertise in product analytics and business intelligence. With an electrical engineering background from NUST and an MBA from Bahria University, I combine technical knowledge with business acumen to create AI solutions that make work more efficient.
+I'm Subha Khalid, a data-driven professional with expertise in product analytics and business intelligence. With an electrical engineering background from NUST and an MBA, I combine technical knowledge with business acumen to create AI solutions that make work more efficient.
 
 Currently based in the UK, I specialize in transforming complex processes into simple, automated workflows. My certifications in Product Analytics and experience with consumer insights drive my approach to building user-focused AI agents.
 
@@ -136,12 +136,6 @@ Currently based in the UK, I specialize in transforming complex processes into s
 
 ## 📬 Contact Me
 
-Interested in custom AI solutions for your business? I specialize in creating intelligent agents that solve specific workflow challenges and boost productivity.
-
-**I can help you with:**
-- **Custom AI agent development**
-- **Workflow automation solutions**
-- **Product analytics and insights tools**
-- **Chrome extension integrations**
+Interested in custom AI solutions discussions?
 
 [📧 Get in touch](mailto:subha.khalid@email.com) or [Connect with me on LinkedIn](https://www.linkedin.com/in/subha-khalid-974a2958)
